@@ -34,6 +34,7 @@ My homebrew RTB C12 Micro Booster implements a booster, DCC generator and Real-t
   - DCC bandwidth monitor
   - DCC-A protocol (incl. stretched start bit)
   - DCC-R protocol (incl. update of RTB decoder on main)
+  - RailCom+ protocol (reverse engineered)
 - **MDU protocol generator**
   - Zimo MDU ([Multi Decoder Update](/../../../../ZIMO-Elektronik/MDU))
   - update of MS and MN decoder
@@ -58,9 +59,12 @@ My homebrew RTB C12 Micro Booster implements a booster, DCC generator and Real-t
   - detects unlimited number of decoder
   - Railcom polarity detection
   - Railcom timing capture for decoder analysis
+  - almost entire RCN-217 feature set
 - **Service Mode**
   - read/write DCC decoder in “service mode”
   - ACK current detector adjustable
+- **Selectrix SX2**
+  - parameter reading (no writing as of now)
 - **Firmware update over the bus**
 
 # Hardware
