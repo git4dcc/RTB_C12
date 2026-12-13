@@ -44,7 +44,6 @@ My homebrew RTB C12 Micro Booster implements a booster, DCC generator and Real-t
   - update of MX decoder
 - **Doehler & Haass update-protocol generator**
   - update of D&H decoder
-  - SX2 par reading
 - **Booster**
   - Software programmable output voltage (3..18V)
   - 1A continuous current (1.5A peak)
